@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Exness Landing Page Clone
 
-## Getting Started
+A responsive, modern landing page clone of the **Exness** website, built with **Next.js** and styled with **Tailwind CSS**. This project demonstrates the ability to replicate complex UI/UX designs with a focus on component structure, responsiveness, and performance.
 
-First, run the development server:
+## 🚀 Live Demo
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+https://my-exness-clone.vercel.app/
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📋 Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Fully Responsive Design:** Optimized for desktop, tablet, and mobile devices.
+- **Modern Stack:** Built using Next.js and Tailwind CSS.
+- **High-Fidelity UI:** A close visual clone of the original Exness landing page.
+- **Interactive Components:** Includes hover effects, responsive navigation, and other dynamic elements.
+- **Fast Performance:** Leverages Next.js for optimal loading speeds and SEO.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Tech Stack
 
-## Learn More
+- **Framework:** [Next.js](https://nextjs.org/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Deployment:** [Vercel](https://vercel.com/)
 
-To learn more about Next.js, take a look at the following resources:
+## 🏃‍♂️ Getting Started
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Follow these steps to run the project locally on your machine.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Prerequisites
 
-## Deploy on Vercel
+Make sure you have Node.js installed on your computer.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- [Node.js](https://nodejs.org/) (version 18 or higher)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Installation
+
+1. **Clone the repository**
+    ```bash
+    git clone https://github.com/your-username/exness-clone.git
+    cd exness-clone
+    ```
+
+2. **Install dependencies**
+    ```bash
+    npm install
+    # or
+    yarn install
+    ```
+
+3. **Run the development server**
+    ```bash
+    npm run dev
+    # or
+    yarn dev
+    ```
+
+4. **Open your browser**
+    Navigate to [http://localhost:3000](http://localhost:3000) to view the project.
+
+## 📸 Project Screenshots
+
+### Desktop View
+![Desktop View](public/sc.png)
+
+### Mobile View
+
+![Mobile View](public/sc2.png)
+
+
+## 📄 License
+
+This project is created for **educational and portfolio purposes** only. Exness is a trademark of its respective owners. This project is not affiliated with or endorsed by Exness.
+
+---
+
+**Happy Coding!** 👨‍💻
